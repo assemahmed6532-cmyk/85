@@ -1,0 +1,324 @@
+ <!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>  المهندس    — الموقع الرسمي</title>
+<meta name="description" content="منارة مكة للنظافة — خدمات تنظيف بالبخار، تنظيف خزانات، تعقيم، غسيل سجاد، تنظيف مخازن. خدمة سريعة وموثوقة داخل مكة والمناطق المجاورة.">
+<style>
+:root{
+  --accent:#0ea5a2;
+  --accent-2:#22c55e;
+  --dark:#0f172a;
+  --muted:#64748b;
+  --bg:#f8fafc;
+  --card:#ffffff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Tahoma','Arial','Helvetica',sans-serif;background:var(--bg);color:var(--dark);line-height:1.6;font-size:16px}
+a{color:var(--accent);text-decoration:none}
+header{background:linear-gradient(90deg,var(--accent),#003f8b);color:white;padding:20px 0}
+.container{max-width:1100px;margin:0 auto;padding:16px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .logo{width:64px;height:64px;border-radius:12px;background:rgba(255,255,255,0.15);display:flex;align-items:center;justify-content:center;font-weight:800}
+nav{margin-top:12px}
+nav a{color:rgba(255,255,255,0.95);margin-left:12px;font-weight:700;font-size:15px}
+.hero{display:flex;flex-direction:column;gap:16px;padding:18px 0}
+.hero h1{font-size:28px;line-height:1.2}
+.hero p{color:rgba(255,255,255,0.95);max-width:760px;font-size:16px}
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--dark);color:white;font-weight:700;text-align:center;font-size:15px}
+main{margin-top:24px}
+.grid{display:grid;gap:16px}
+.services{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+.card h3,h2{margin:12px 0 8px;font-size:18px}
+.card p, .card li{font-size:15px}
+.gallery{display:flex;gap:8px;flex-wrap:wrap}
+.gallery img{width:calc(50% - 4px);border-radius:8px}
+form{display:grid;gap:12px}
+label{font-weight:700;margin-bottom:4px;font-size:15px}
+input,textarea,select{padding:10px;border-radius:8px;border:1px solid #e6eef0;width:100%;font-size:15px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.row .col{flex:1}
+footer{margin-top:28px;padding:20px;text-align:center;color:var(--muted);font-size:14px}
+.top-contact{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.phone-btn{background:white;padding:8px 12px;border-radius:10px;color:var(--dark);font-weight:800;text-decoration:none;font-size:14px}
+.badges{display:flex;gap:8px;align-items:center;margin-top:8px;font-size:13px}
+.video-wrap{border-radius:12px;overflow:hidden}
+.fixed-circle {
+  position:fixed;
+  bottom:20px;
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 4px 12px rgba(0,0,0,0.2);
+  color:white;
+  font-weight:700;
+  cursor:pointer;
+  z-index:999;
+  transition:transform 0.2s;
+}
+.fixed-circle:hover{transform:scale(1.1)}
+.circle-left{left:20px;background:#0ea5a2}
+.circle-right{right:20px;background:#22c55e}
+.overlay{
+  position:fixed;top:0;left:0;width:100%;height:100%;
+  background:rgba(0,0,0,0.6);display:none;z-index:998;
+}
+#bookingModal{
+  position:fixed;top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  background:white;padding:20px;border-radius:12px;
+  display:none;z-index:999;
+  max-width:320px;width:90%;
+  text-align:center;box-shadow:0 6px 18px rgba(0,0,0,0.3);
+}
+.modal-option{display:block;margin:8px 0;padding:10px 12px;background:var(--accent);color:white;border-radius:8px;font-weight:700;text-decoration:none;font-size:15px}
+.modal-close{padding:6px 12px;margin-top:12px;border:none;border-radius:8px;background:#ccc;font-weight:700;cursor:pointer;font-size:14px}
+@media(min-width:900px){
+  .hero{flex-direction:row;justify-content:space-between;align-items:center}
+  .hero h1{font-size:40px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <div class="brand">
+          <div class="logo">
+            <img src="شعار منارة مكة.jpg" alt="شعار منارة مكة للنظافة" style="max-width:48px;max-height:48px;object-fit:contain">
+          </div>
+          <div>
+            <div style="font-size:18px;font-weight:900">   المهندس      </div>
+            <div style="font-size:13px;color:rgba(255,255,255,0.9);margin-top:2px">بخّار — خزانات — تعقيم — غسيل سجاد — عزل طيور</div>
+          </div>
+        </div>
+        <div class="badges">
+          <span style="background:rgba(255,255,255,0.12);padding:6px 8px;border-radius:8px;font-weight:700">خدمة داخل مكة</span>
+          <span style="background:rgba(255,255,255,0.12);padding:6px 8px;border-radius:8px;font-weight:700">فريق مدرّب</span>
+        </div>
+      </div>
+      <div class="top-contact">
+         <a class="phone-btn" href="tel:+0569253590">0569253590</a>
+        <a class="btn" onclick="openBookingModal()">احجز الآن</a>
+      </div>
+    </div>
+ <nav>
+  <a href="https://assemahmed6532-cmyk.github.io/-7523583/" target="_blank" rel="noopener">خدماتنا</a>
+  <a href="https://assemahmed6532-cmyk.github.io/-565/" target="_blank" rel="noopener">الباقات</a>
+  <a href="https://assemahmed6532-cmyk.github.io/-547/" target="_blank" rel="noopener">من نحنا</a>
+  <a href="https://assemahmed6532-cmyk.github.io/-544/" target="_blank" rel="noopener">تواصل</a>
+</nav>
+
+    <div class="hero">
+      <div>
+        <h1>حلول نظافة احترافية —   المهندس</h1>
+        <p>نقدّم خدمات تنظيف شاملة: تنظيف بالبخار، تعقيم، تنظيف خزانات المياه، غسيل سجاد، تنظيف مخازن. فريقنا يستخدم معدات حديثة ومواد آمنة صحياً.</p>
+        <div style="margin-top:12px">
+          <a class="btn" href="#services">اطّلع على الخدمات</a>
+          <a style="margin-inline-start:8px;background:transparent;border:2px solid white;color:white;padding:8px 12px;border-radius:8px;font-weight:700;text-decoration:none" href="#contact">تواصل معنا</a>
+        </div>
+      </div>
+      <div style="max-width:420px">
+        <div class="video-wrap card">
+          <iframe width="100%" height="240" src="منارة مكة للنظافة من افضل .mp4" title="فيديو تعريفي منارة مكة" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- الخدمات -->
+  <section id="services" class="grid services">
+    <div class="card">
+      <h3>تنظيف بالبخار (منازل ومكاتب)</h3>
+      <p>تنظيف عميق للسجاد، الأرائك، الستائر والأسطح من دون استخدام مواد كيميائية ضارة. يزيل البقع والروائح ويعقّم الأسطح.</p>
+      <ul>
+        <li>خدمة سريعة ومجدولة</li>
+        <li>المواد آمنة للأطفال والحيوانات</li>
+        <li>خدمة ما بعد التنفيذ للتأكد من الرضا</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>تنظيف خزانات المياه</h3>
+      <p>نقوم بتفريغ الخزان، تنظيف القعر والجدران، وتعقيم شامل مع تقرير حالة وصور قبل وبعد.</p>
+      <p><strong>مدة العمل:</strong> عادة 1-3 ساعات حسب حجم الخزان.</p>
+    </div>
+    <div class="card">
+      <h3>تعقيم شامل</h3>
+      <p>تعقيم منازل ومكاتب ومخازن باستخدام مطهرات معتمدة وإجراءات أمان مع شهادة تعقيم عند الطلب.</p>
+    </div>
+    <div class="card">
+      <h3>طارد طيور</h3>
+      <p>نقدم خدمة طارد الطيور الاحترافي لحماية الأسطح، المكيفات، الخزانات، والواجهات من تجمع الطيور ومخلفاتها.</p>
+    </div>
+  </section>
+
+  <!-- الباقات -->
+  <section id="packages" style="margin-top:24px">
+    <div class="card">
+      <h2>باقاتنا الجاهزة</h2>
+      <div style="display:grid;gap:12px">
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <div class="card" style="flex:1;min-width:220px">
+            <h3>الباقة الأساسية</h3>
+            <p>تنظيف بالبخار لغرفة/سجاد صغير + تعقيم سطحي.</p>
+            <p><strong>السعر:</strong> يبدأ من 99 ريال</p>
+          </div>
+          <div class="card" style="flex:1;min-width:220px">
+            <h3>باقة الخزان</h3>
+            <p>تنظيف خزان حتى 1000 لتر + تعقيم + تقرير وصور.</p>
+            <p><strong>السعر:</strong> يبدأ من 150 ريال</p>
+          </div>
+          <div class="card" style="flex:1;min-width:220px">
+            <h3>باقة طيور</h3>
+            <p>عزل طيور الأسطح بطريقة احترافية.</p>
+            <p><strong>السعر:</strong> يبدأ من 200 ريال</p>
+          </div>
+        </div>
+        <p style="color:var(--muted)">الأسعار تقريبية وتختلف حسب المساحة والحالة. للتواصل استخدم الأرقام أعلاه أو نموذج الحجز.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- معرض الصور والفيديو -->
+  <section id="gallery" style="margin-top:24px">
+    <div class="card">
+      <h2>معرض الصور والفيديو</h2>
+      <div class="gallery">
+        <img src="39fa1e5aa4b590dab98aa8768fa8c532.jpg" alt="منارة مكة">
+        <img src="898adc35122cb2bc8b4909c31f4cc520.jpg" alt="منارة مكة">
+        <img src="b1cdcbec8059eba6acf05fc3614bdb88.jpg" alt="خزان">
+        <img src="خزان 2.jpg" alt="بخار">
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+        <div class="video-wrap card" style="flex:1;min-width:260px">
+          <iframe width="100%" height="180" src="WhatsApp Video 2025-10-26 at 21.22.20_6a1884b2.mp4" frameborder="0" allowfullscreen></iframe>
+        </div>
+        <div class="video-wrap card" style="flex:1;min-width:260px">
+          <iframe width="100%" height="180" src="عاصم.mp4" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- نموذج الحجز -->
+  <section id="booking" style="margin-top:24px">
+    <div class="card">
+      <h2>نموذج حجز / طلب خدمة</h2>
+      <form id="bookingForm" onsubmit="handleSubmit(event)">
+        <div class="row">
+          <div class="col">
+            <label>الاسم الكامل</label>
+            <input type="text" id="name" required placeholder="مثال: محمد أحمد">
+          </div>
+          <div class="col">
+            <label>الهاتف</label>
+            <input type="tel" id="phone" required placeholder="مثال: 05xxxxxxxx">
+          </div>
+        </div>
+        <label>اختر الخدمة</label>
+        <select id="service">
+          <option>تنظيف بالبخار</option>
+          <option>تنظيف خزانات</option>
+          <option>تعقيم</option>
+          <option>طارد طيور</option>
+          <option>نوع خدمة مختلفة</option>
+        </select>
+        <label>المدينة/العنوان</label>
+        <input id="address" placeholder="شارع، حي، أو موقع...">
+        <label>ملاحظات</label>
+        <textarea id="notes" rows="3" placeholder="أي تفاصيل إضافية..."></textarea>
+        <div style="display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap">
+          <button class="btn" type="submit">أرسل الطلب</button>
+          <button type="button" onclick="saveDraft()" style="padding:10px 14px;border-radius:8px;border:1px solid #ccc;background:white">حفظ كمسودة</button>
+          <div id="bookingMsg" style="color:green;font-weight:700"></div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- من نحن -->
+  <section id="about" style="margin-top:24px">
+    <div class="card">
+      <h2>من نحن</h2>
+      <p>    المهندس شركة متخصصة في خدمات النظافة المنزلية والصناعية بمكة. فريقنا يلتزم بمعايير السلامة المهنية ويستخدم معدات حديثة لتقديم أفضل نتيجة.</p>
+      <ul>
+        <li>خبرة +5 سنوات في مجال التنظيف</li>
+        <li>معدات ومطهرات معتمدة</li>
+        <li>ضمان جودة ومتابعة لما بعد الخدمة</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- الأسئلة الشائعة -->
+  <section id="faq" style="margin-top:24px">
+    <div class="card">
+      <h2>الأسئلة الشائعة</h2>
+      <details><summary>كيف أحجز؟</summary><p>يمكن الحجز عبر النموذج أعلاه أو الاتصال بأي من الرقمين أو إرسال رسالة واتساب.</p></details>
+      <details><summary>هل المواد آمنة للأطفال؟</summary><p>نعم، نستخدم مواد ومطهرات آمنة ومعتمدة.</p></details>
+      <details><summary>كم تستغرق خدمة تنظيف الخزان؟</summary><p>عادة 1-3 ساعات حسب حجم الخزان والحالة.</p></details>
+    </div>
+  </section>
+
+  <!-- تواصل -->
+  <section id="contact" style="margin-top:24px" class="card">
+    <h2>تواصل معنا</h2>
+    <p>الهاتف: <a href="tel:+0569253590">0569253590</a></p>
+    <p>التواصل واتساب: <a href="https://wa.me/0569253590">اضغط هنا</a></p>
+    <p>البريد: <a href="mailto:assem37387@gmail.com">assem37387@gmail.com</a></p>
+    <p>ساعات العمل: 6 صباحًا — 12 مساءً</p>
+    <div style="margin-top:10px">
+      <a class="btn" href="tel:+0569253590">اتصل الآن</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>شركة شفرة المستقبل future code</p>
+    <p style="font-size:13px;color:var(--muted)">شكرا لك على تواصلك معنا 01031878298</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/966569253590" class="fixed-circle circle-right" target="_blank">واتساب</a>
+<a href="tel:+0569253590" class="fixed-circle circle-left">اتصال</a>
+
+<div class="overlay" id="overlay" onclick="closeBookingModal()"></div>
+<div id="bookingModal">
+  <h3>اختر طريقة الحجز</h3>
+  <a class="modal-option" href="tel:+0569253590">اتصال مباشر</a>
+  <a class="modal-option" href="https://wa.me/0569253590">واتساب</a>
+  <button class="modal-close" onclick="closeBookingModal()">إغلاق</button>
+</div>
+
+<script>
+function openBookingModal(){document.getElementById('bookingModal').style.display='block';document.getElementById('overlay').style.display='block'}
+function closeBookingModal(){document.getElementById('bookingModal').style.display='none';document.getElementById('overlay').style.display='none'}
+function saveDraft(){
+  const draft={name:name.value,phone:phone.value,service:service.value,address:address.value,notes:notes.value};
+  localStorage.setItem('bookingDraft',JSON.stringify(draft));
+  alert('تم حفظ المسودة');
+}
+function loadDraft(){
+  const draft=JSON.parse(localStorage.getItem('bookingDraft'));
+  if(draft){name.value=draft.name||'';phone.value=draft.phone||'';service.value=draft.service||'';address.value=draft.address||'';notes.value=draft.notes||'';}
+}
+loadDraft();
+function handleSubmit(e){
+  e.preventDefault();
+  const message=`مرحبا, أود حجز الخدمة:\nالاسم: ${name.value}\nالهاتف: ${phone.value}\nالخدمة: ${service.value}\nالعنوان: ${address.value}\nملاحظات: ${notes.value}`;
+  window.open(`https://wa.me/966569253590?text=${encodeURIComponent(message)}`,'_blank');
+  bookingMsg.innerText='تم إرسال الطلب عبر واتساب!';
+}
+</script>
+
+</body>
+</html>
